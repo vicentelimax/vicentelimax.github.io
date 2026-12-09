@@ -70,3 +70,9 @@
         font-size: 2.3rem;
     }
 }
+/* Portfólio */
+.projeto-card { transition: transform .2s ease, box-shadow .2s ease; }
+.projeto-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px #0008; }
+.projeto-tipo { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: royalblue; font-weight: bold; }
+.projeto-desc { color: #c7cdd3; font-size: .95rem; }
+.projeto-tag { font-size: .75rem; border: 1px solid #4a525b; border-radius: 999px; padding: 2px 10px; color: #c7cdd3; }
